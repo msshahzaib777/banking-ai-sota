@@ -1,0 +1,45 @@
+[submodule "01-Credit-Underwriting-and-Risk-Rating"]
+	path = 01-Credit-Underwriting-and-Risk-Rating
+	url = https://github.com/msshahzaib777/banking-ai-sota-01-credit-underwriting-and-risk-rating.git
+[submodule "02-AML-and-Realtime-Fraud"]
+	path = 02-AML-and-Realtime-Fraud
+	url = https://github.com/msshahzaib777/banking-ai-sota-02-aml-and-realtime-fraud.git
+[submodule "03-ATM-Cash-and-Treasury-Forecasting"]
+	path = 03-ATM-Cash-and-Treasury-Forecasting
+	url = https://github.com/msshahzaib777/banking-ai-sota-03-atm-cash-and-treasury-forecasting.git
+[submodule "04-Email-Monitoring"]
+	path = 04-Email-Monitoring
+	url = https://github.com/msshahzaib777/banking-ai-sota-04-email-monitoring.git
+[submodule "05-NL-Report-Generation-and-Regulatory-Reporting"]
+	path = 05-NL-Report-Generation-and-Regulatory-Reporting
+	url = https://github.com/msshahzaib777/banking-ai-sota-05-nl-report-generation-and-regulatory-reporting.git
+[submodule "06-Meeting-Assistant"]
+	path = 06-Meeting-Assistant
+	url = https://github.com/msshahzaib777/banking-ai-sota-06-meeting-assistant.git
+[submodule "07-Voice-Agents-Call-Centre-CRM"]
+	path = 07-Voice-Agents-Call-Centre-CRM
+	url = https://github.com/msshahzaib777/banking-ai-sota-07-voice-agents-call-centre-crm.git
+[submodule "08-Document-AI-Onboarding-and-Loan-Docs"]
+	path = 08-Document-AI-Onboarding-and-Loan-Docs
+	url = https://github.com/msshahzaib777/banking-ai-sota-08-document-ai-onboarding-and-loan-docs.git
+[submodule "09-Reconciliation-and-Matching"]
+	path = 09-Reconciliation-and-Matching
+	url = https://github.com/msshahzaib777/banking-ai-sota-09-reconciliation-and-matching.git
+[submodule "10-Enterprise-GPT-RAG-Assistant"]
+	path = 10-Enterprise-GPT-RAG-Assistant
+	url = https://github.com/msshahzaib777/banking-ai-sota-10-enterprise-gpt-rag-assistant.git
+[submodule "11-SOC-NOC-AIOps"]
+	path = 11-SOC-NOC-AIOps
+	url = https://github.com/msshahzaib777/banking-ai-sota-11-soc-noc-aiops.git
+[submodule "12-Branch-Vision-Teller-Occupancy"]
+	path = 12-Branch-Vision-Teller-Occupancy
+	url = https://github.com/msshahzaib777/banking-ai-sota-12-branch-vision-teller-occupancy.git
+[submodule "13-Face-Recognition-Attendance"]
+	path = 13-Face-Recognition-Attendance
+	url = https://github.com/msshahzaib777/banking-ai-sota-13-face-recognition-attendance.git
+[submodule "14-HR-Attrition-and-Performance"]
+	path = 14-HR-Attrition-and-Performance
+	url = https://github.com/msshahzaib777/banking-ai-sota-14-hr-attrition-and-performance.git
+[submodule "15-Pakistan-Banking-Context"]
+	path = 15-Pakistan-Banking-Context
+	url = https://github.com/msshahzaib777/banking-ai-sota-15-pakistan-banking-context.git
